@@ -1,0 +1,139 @@
+{
+  "algorithm_summary": "Dual RandomForestClassifier (60 trees, Gini impurity splitting, bootstrap bagging, sqrt(d) feature subsampling) compiled to sub-0.3ms native Python Fast-Forest bytecode.",
+  "loss_functions": {
+    "split_criterion": "Gini Impurity: G = 1 - sum(p_i^2) \u2014 fast O(1) impurity reduction per split, ideal for noisy edge sensors & gaze jitter.",
+    "evaluation_loss": "Multi-Class Log-Loss (Cross-Entropy) & Binary Brier Score \u2014 penalizes overconfident wrong alerts to ensure caregiver safety."
+  },
+  "sensor_model": {
+    "train_rows": 57600,
+    "test_rows": 14400,
+    "accuracy": 0.99382,
+    "macro_f1": 0.99382,
+    "macro_precision": 0.99383,
+    "macro_recall": 0.99382,
+    "macro_roc_auc": 0.99991,
+    "log_loss": 0.02594,
+    "fast_ms": 0.017,
+    "sklearn_ms": 11.465,
+    "binary_alert_accuracy": 0.99924,
+    "binary_alert_f1": 0.99943,
+    "brier_score": 0.00082,
+    "threshold_curve": [
+      {
+        "threshold": 0.3,
+        "accuracy_pct": 99.38,
+        "coverage_pct": 100.0
+      },
+      {
+        "threshold": 0.4,
+        "accuracy_pct": 99.39,
+        "coverage_pct": 99.99
+      },
+      {
+        "threshold": 0.5,
+        "accuracy_pct": 99.4,
+        "coverage_pct": 99.92
+      },
+      {
+        "threshold": 0.6,
+        "accuracy_pct": 99.53,
+        "coverage_pct": 99.51
+      },
+      {
+        "threshold": 0.7,
+        "accuracy_pct": 99.8,
+        "coverage_pct": 98.51
+      },
+      {
+        "threshold": 0.75,
+        "accuracy_pct": 99.85,
+        "coverage_pct": 98.01
+      },
+      {
+        "threshold": 0.8,
+        "accuracy_pct": 99.89,
+        "coverage_pct": 97.45
+      },
+      {
+        "threshold": 0.85,
+        "accuracy_pct": 99.93,
+        "coverage_pct": 96.63
+      },
+      {
+        "threshold": 0.9,
+        "accuracy_pct": 99.96,
+        "coverage_pct": 95.26
+      },
+      {
+        "threshold": 0.95,
+        "accuracy_pct": 99.96,
+        "coverage_pct": 92.16
+      }
+    ]
+  },
+  "gaze_model": {
+    "train_rows": 57600,
+    "test_rows": 14400,
+    "accuracy": 0.96083,
+    "macro_f1": 0.96086,
+    "macro_precision": 0.96093,
+    "macro_recall": 0.96083,
+    "macro_roc_auc": 0.99891,
+    "log_loss": 0.11891,
+    "fast_ms": 0.0254,
+    "sklearn_ms": 11.47,
+    "threshold_curve": [
+      {
+        "threshold": 0.3,
+        "accuracy_pct": 96.08,
+        "coverage_pct": 100.0
+      },
+      {
+        "threshold": 0.4,
+        "accuracy_pct": 96.11,
+        "coverage_pct": 99.97
+      },
+      {
+        "threshold": 0.5,
+        "accuracy_pct": 96.27,
+        "coverage_pct": 99.69
+      },
+      {
+        "threshold": 0.6,
+        "accuracy_pct": 97.07,
+        "coverage_pct": 97.85
+      },
+      {
+        "threshold": 0.7,
+        "accuracy_pct": 97.66,
+        "coverage_pct": 96.01
+      },
+      {
+        "threshold": 0.75,
+        "accuracy_pct": 97.97,
+        "coverage_pct": 94.84
+      },
+      {
+        "threshold": 0.8,
+        "accuracy_pct": 98.26,
+        "coverage_pct": 93.51
+      },
+      {
+        "threshold": 0.85,
+        "accuracy_pct": 98.52,
+        "coverage_pct": 91.72
+      },
+      {
+        "threshold": 0.9,
+        "accuracy_pct": 98.85,
+        "coverage_pct": 88.48
+      },
+      {
+        "threshold": 0.95,
+        "accuracy_pct": 99.31,
+        "coverage_pct": 81.62
+      }
+    ]
+  },
+  "runtime_seconds": 15.8
+}
