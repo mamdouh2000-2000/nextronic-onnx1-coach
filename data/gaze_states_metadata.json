@@ -1,0 +1,98 @@
+{
+  "0": {
+    "state_id": 0,
+    "state_name": "ZONE_0_TOP_LEFT",
+    "is_blink_event": 0,
+    "grid_row": 0,
+    "grid_col": 0,
+    "center_h": 0.28,
+    "center_v": 0.3
+  },
+  "1": {
+    "state_id": 1,
+    "state_name": "ZONE_1_TOP_CENTER",
+    "is_blink_event": 0,
+    "grid_row": 0,
+    "grid_col": 1,
+    "center_h": 0.5,
+    "center_v": 0.3
+  },
+  "2": {
+    "state_id": 2,
+    "state_name": "ZONE_2_TOP_RIGHT",
+    "is_blink_event": 0,
+    "grid_row": 0,
+    "grid_col": 2,
+    "center_h": 0.72,
+    "center_v": 0.3
+  },
+  "3": {
+    "state_id": 3,
+    "state_name": "ZONE_3_MID_LEFT",
+    "is_blink_event": 0,
+    "grid_row": 1,
+    "grid_col": 0,
+    "center_h": 0.28,
+    "center_v": 0.5
+  },
+  "4": {
+    "state_id": 4,
+    "state_name": "ZONE_4_MID_CENTER",
+    "is_blink_event": 0,
+    "grid_row": 1,
+    "grid_col": 1,
+    "center_h": 0.5,
+    "center_v": 0.5
+  },
+  "5": {
+    "state_id": 5,
+    "state_name": "ZONE_5_MID_RIGHT",
+    "is_blink_event": 0,
+    "grid_row": 1,
+    "grid_col": 2,
+    "center_h": 0.72,
+    "center_v": 0.5
+  },
+  "6": {
+    "state_id": 6,
+    "state_name": "ZONE_6_BOT_LEFT",
+    "is_blink_event": 0,
+    "grid_row": 2,
+    "grid_col": 0,
+    "center_h": 0.28,
+    "center_v": 0.7
+  },
+  "7": {
+    "state_id": 7,
+    "state_name": "ZONE_7_BOT_CENTER",
+    "is_blink_event": 0,
+    "grid_row": 2,
+    "grid_col": 1,
+    "center_h": 0.5,
+    "center_v": 0.7
+  },
+  "8": {
+    "state_id": 8,
+    "state_name": "ZONE_8_BOT_RIGHT",
+    "is_blink_event": 0,
+    "grid_row": 2,
+    "grid_col": 2,
+    "center_h": 0.72,
+    "center_v": 0.7
+  },
+  "9": {
+    "state_id": 9,
+    "state_name": "SINGLE_BLINK_NAV",
+    "is_blink_event": 1
+  },
+  "10": {
+    "state_id": 10,
+    "state_name": "DOUBLE_BLINK_OK",
+    "is_blink_event": 1
+  },
+  "11": {
+    "state_id": 11,
+    "state_name": "EYES_CLOSED_REST",
+    "is_blink_event": 1
+  }
+}

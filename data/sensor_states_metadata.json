@@ -1,0 +1,218 @@
+{
+  "0": {
+    "state_id": 0,
+    "state_name": "CALM_REST",
+    "binary_alert": 0,
+    "alert_level": 0,
+    "display_name": "Calm & Steady Rest",
+    "gyro_range": [
+      0.15,
+      4.5
+    ],
+    "hp_range": [
+      0.08,
+      2.0
+    ],
+    "accel_range": [
+      0.003,
+      0.035
+    ],
+    "freq_range": [
+      0.2,
+      2.8
+    ],
+    "tremor_range": [
+      0.05,
+      0.3
+    ],
+    "bpm_range": [
+      62.0,
+      92.0
+    ],
+    "spo2_range": [
+      96.0,
+      99.8
+    ],
+    "advice": "Patient posture and resting vitals are calm and stable."
+  },
+  "1": {
+    "state_id": 1,
+    "state_name": "NORMAL_HEAD_MOVE",
+    "binary_alert": 0,
+    "alert_level": 0,
+    "display_name": "Normal Voluntary Movement",
+    "gyro_range": [
+      12.0,
+      48.0
+    ],
+    "hp_range": [
+      1.8,
+      7.5
+    ],
+    "accel_range": [
+      0.06,
+      0.24
+    ],
+    "freq_range": [
+      0.4,
+      2.4
+    ],
+    "tremor_range": [
+      0.06,
+      0.32
+    ],
+    "bpm_range": [
+      65.0,
+      98.0
+    ],
+    "spo2_range": [
+      95.5,
+      99.6
+    ],
+    "advice": "Smooth intentional head/body adjustment (low frequency 0.4-2.4 Hz)."
+  },
+  "2": {
+    "state_id": 2,
+    "state_name": "SPASTIC_TREMOR_MILD",
+    "binary_alert": 1,
+    "alert_level": 1,
+    "display_name": "Mild Spastic Tremor",
+    "gyro_range": [
+      14.0,
+      44.0
+    ],
+    "hp_range": [
+      9.5,
+      28.0
+    ],
+    "accel_range": [
+      0.08,
+      0.28
+    ],
+    "freq_range": [
+      3.5,
+      9.5
+    ],
+    "tremor_range": [
+      0.48,
+      0.85
+    ],
+    "bpm_range": [
+      84.0,
+      118.0
+    ],
+    "spo2_range": [
+      94.5,
+      99.2
+    ],
+    "advice": "Repetitive 3.5-9.5 Hz tremor oscillation detected. Monitor comfort and switch to Blink Mode if needed."
+  },
+  "3": {
+    "state_id": 3,
+    "state_name": "SUDDEN_JERK_FALL",
+    "binary_alert": 1,
+    "alert_level": 2,
+    "display_name": "Sudden Jerk / Fall Impact",
+    "gyro_range": [
+      95.0,
+      240.0
+    ],
+    "hp_range": [
+      55.0,
+      160.0
+    ],
+    "accel_range": [
+      0.45,
+      1.45
+    ],
+    "freq_range": [
+      1.5,
+      11.0
+    ],
+    "tremor_range": [
+      0.3,
+      0.78
+    ],
+    "bpm_range": [
+      92.0,
+      138.0
+    ],
+    "spo2_range": [
+      93.0,
+      99.0
+    ],
+    "advice": "ALERT: High angular velocity & dynamic acceleration spike (>0.45 g). Check patient immediately!"
+  },
+  "4": {
+    "state_id": 4,
+    "state_name": "ELEVATED_HEART_RATE",
+    "binary_alert": 1,
+    "alert_level": 1,
+    "display_name": "Elevated Pulse (MAX)",
+    "gyro_range": [
+      0.3,
+      12.0
+    ],
+    "hp_range": [
+      0.2,
+      4.5
+    ],
+    "accel_range": [
+      0.005,
+      0.08
+    ],
+    "freq_range": [
+      0.3,
+      3.2
+    ],
+    "tremor_range": [
+      0.08,
+      0.35
+    ],
+    "bpm_range": [
+      112.0,
+      152.0
+    ],
+    "spo2_range": [
+      93.0,
+      98.8
+    ],
+    "advice": "Experimental optical pulse estimate elevated (>112 BPM) while motion is calm. Check comfort/hydration."
+  },
+  "5": {
+    "state_id": 5,
+    "state_name": "CRITICAL_DISTRESS",
+    "binary_alert": 1,
+    "alert_level": 2,
+    "display_name": "Critical Spasm + High Pulse",
+    "gyro_range": [
+      65.0,
+      185.0
+    ],
+    "hp_range": [
+      42.0,
+      125.0
+    ],
+    "accel_range": [
+      0.38,
+      1.15
+    ],
+    "freq_range": [
+      4.2,
+      12.0
+    ],
+    "tremor_range": [
+      0.6,
+      0.96
+    ],
+    "bpm_range": [
+      126.0,
+      174.0
+    ],
+    "spo2_range": [
+      88.5,
+      96.5
+    ],
+    "advice": "CRITICAL ALERT: Severe rapid oscillation combined with elevated pulse. Trigger caregiver Telegram SOS!"
+  }
+}

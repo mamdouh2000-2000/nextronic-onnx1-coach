@@ -1,0 +1,12 @@
+numpy
+opencv-python
+onnxruntime
+scikit-learn
+joblib
+matplotlib
+sounddevice
+websockets
+google-genai
+smbus2
+openpyxl
+reportlab

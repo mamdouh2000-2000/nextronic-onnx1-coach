@@ -1,0 +1,38 @@
+=== NEXTRONIC CEREBRAL PALSY EYE-GAZE AAC & BIOMETRIC SAFETY — DUAL AI REPORT ===
+Model 1 (MPU+MAX Safety) : Acc=99.38% | Macro F1=0.9938 | ROC-AUC=0.9999 | Latency=0.017 ms
+Model 2 (Gaze & Blink)   : Acc=96.08% | Macro F1=0.9609 | ROC-AUC=0.9989 | Latency=0.0254 ms
+Binary Safety Alert      : Acc=99.92% | F1=0.9994 | Brier=0.00082
+
+--- Model 1 Classification Report ---
+                     precision    recall  f1-score   support
+
+          CALM_REST     0.9979    0.9983    0.9981      2400
+   NORMAL_HEAD_MOVE     0.9996    0.9988    0.9992      2400
+SPASTIC_TREMOR_MILD     0.9983    1.0000    0.9992      2400
+   SUDDEN_JERK_FALL     0.9882    0.9796    0.9839      2400
+ELEVATED_HEART_RATE     0.9987    0.9979    0.9983      2400
+  CRITICAL_DISTRESS     0.9802    0.9883    0.9842      2400
+
+           accuracy                         0.9938     14400
+          macro avg     0.9938    0.9938    0.9938     14400
+       weighted avg     0.9938    0.9938    0.9938     14400
+
+--- Model 2 Classification Report ---
+                   precision    recall  f1-score   support
+
+  ZONE_0_TOP_LEFT     0.9567    0.9567    0.9567      1200
+ZONE_1_TOP_CENTER     0.9440    0.9550    0.9495      1200
+ ZONE_2_TOP_RIGHT     0.9618    0.9442    0.9529      1200
+  ZONE_3_MID_LEFT     0.9303    0.9350    0.9327      1200
+ZONE_4_MID_CENTER     0.9309    0.9317    0.9313      1200
+ ZONE_5_MID_RIGHT     0.9255    0.9425    0.9339      1200
+  ZONE_6_BOT_LEFT     0.9646    0.9550    0.9598      1200
+ZONE_7_BOT_CENTER     0.9493    0.9508    0.9500      1200
+ ZONE_8_BOT_RIGHT     0.9697    0.9608    0.9653      1200
+ SINGLE_BLINK_NAV     0.9992    0.9992    0.9992      1200
+  DOUBLE_BLINK_OK     0.9992    0.9992    0.9992      1200
+ EYES_CLOSED_REST     1.0000    1.0000    1.0000      1200
+
+         accuracy                         0.9608     14400
+        macro avg     0.9609    0.9608    0.9609     14400
+     weighted avg     0.9609    0.9608    0.9609     14400

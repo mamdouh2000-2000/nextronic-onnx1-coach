@@ -1,0 +1,15 @@
+{
+  "ui_lang": "en",
+  "interaction_mode": "gaze",
+  "dwell_seconds": 0.6,
+  "double_blink_window": 2.0,
+  "blink_min_s": 0.055,
+  "blink_max_s": 0.55,
+  "ear_ratio_mult": 0.68,
+  "fast_eye_only": true,
+  "telegram_bot_token": "9117252676:AAFRbRvIg761YLMwMFg_aTh7Dpg53znvMQw",
+  "telegram_chat_id": "7071589592",
+  "telegram_send_all": false,
+  "gemini_api_key": "AIzaSyCXaBiOkCkVyHPd2iVvZV1JzDbB7iEMkfY",
+  "has_max_sensor": true
+}
